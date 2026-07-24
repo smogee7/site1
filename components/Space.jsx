@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
@@ -130,7 +130,7 @@ export default function Space() {
   };
 
   return (
-    <section id="space" className="relative overflow-hidden bg-ink py-20 sm:py-28">
+    <section id="space" className="relative overflow-hidden bg-ink py-14 sm:py-28">
       <div className="absolute inset-0 tex-concrete opacity-45" />
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-5 sm:px-8">
@@ -167,15 +167,20 @@ export default function Space() {
         {/* управление */}
         <div className="mt-10 flex items-center justify-between gap-6">
           <div className="flex items-center gap-3">
+            {/* сама полоска тонкая, но кнопка вокруг неё — во весь палец */}
             {STOPS.map((s, i) => (
               <button
                 key={s.n}
                 onClick={() => goTo(i)}
                 aria-label={`Кадр ${s.n}: ${s.title}`}
-                className={`h-[3px] transition-all duration-300 ${
-                  i === index ? "w-12 bg-acid" : "w-6 bg-white/25 hover:bg-white/50"
-                }`}
-              />
+                className="group flex h-11 items-center px-1"
+              >
+                <span
+                  className={`block h-[3px] transition-all duration-300 ${
+                    i === index ? "w-12 bg-acid" : "w-6 bg-white/25 group-hover:bg-white/50"
+                  }`}
+                />
+              </button>
             ))}
             <span className="ml-3 font-cond text-[10px] tracking-[0.28em] text-dust">
               {STOPS[index]?.n} / 0{STOPS.length}

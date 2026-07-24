@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { motion } from "framer-motion";
@@ -29,7 +29,7 @@ const RATIOS = [
 
 export default function Shop() {
   return (
-    <section id="shop" className="relative overflow-hidden bg-ink py-24 sm:py-36">
+    <section id="shop" className="relative overflow-hidden bg-ink py-16 sm:py-36">
       <div className="absolute inset-0 tex-concrete opacity-40" />
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent" />
 

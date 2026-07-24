@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
@@ -18,7 +18,7 @@ export default function Sound() {
   const { playing, play } = useMusic();
 
   return (
-    <section id="sound" ref={ref} className="relative overflow-hidden bg-black py-24 sm:py-32">
+    <section id="sound" ref={ref} className="relative overflow-hidden bg-black py-16 sm:py-32">
       {/* фон — сильно приглушён, чтобы не спорил с заголовком */}
       <motion.div style={{ y: bgY }} className="absolute inset-[-8%] z-0 opacity-25">
         <Photo src={SOUND[0]} alt="" grade="grade-cold" className="h-full w-full" />
@@ -79,7 +79,7 @@ export default function Sound() {
                 {!playing && (
                   <button
                     onClick={play}
-                    className="font-cond text-[10px] tracking-[0.28em] text-acid underline underline-offset-4 hover:text-bone"
+                    className="-my-3 flex min-h-[44px] items-center pl-4 font-cond text-[10px] tracking-[0.28em] text-acid underline underline-offset-4 hover:text-bone"
                   >
                     ВКЛЮЧИТЬ ЗВУК
                   </button>
@@ -145,7 +145,7 @@ export default function Sound() {
       </div>
 
       {/* бегущая строка со строками */}
-      <div className="relative z-10 mt-24 border-y border-acid/25 bg-black/60 py-4">
+      <div className="relative z-10 mt-14 border-y border-acid/25 bg-black/60 py-4 sm:mt-24">
         <Marquee
           items={BARS}
           className="display text-[22px] tracking-tight text-acid/90 sm:text-[34px]"

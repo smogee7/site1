@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
@@ -25,7 +25,7 @@ export default function Tea() {
   const y2 = useTransform(scrollYProgress, [0, 1], ["10%", "-10%"]);
 
   return (
-    <section id="tea" ref={ref} className="relative overflow-hidden bg-[#0c0a08] py-24 sm:py-36">
+    <section id="tea" ref={ref} className="relative overflow-hidden bg-[#0c0a08] py-16 sm:py-36">
       {/* тёплый свет лампы */}
       <div
         className="pointer-events-none absolute left-1/2 top-0 h-[70vh] w-[70vh] -translate-x-1/2 -translate-y-1/3 rounded-full blur-[120px]"
@@ -70,9 +70,12 @@ export default function Tea() {
               </div>
             </motion.div>
 
+            {/* На узких экранах вторая фотография идёт в потоке: в виде
+                абсолютного выноса она наезжала на подпись «05 · ЧАЙНАЯ».
+                Со среднего размера возвращается в нахлёст. */}
             <motion.div
               style={{ y: y2 }}
-              className="absolute -bottom-14 right-0 w-[48%] sm:-right-6 lg:-right-12"
+              className="relative ml-auto mt-4 w-[56%] sm:w-[46%] lg:absolute lg:-bottom-14 lg:-right-12 lg:mt-0 lg:w-[48%]"
             >
               <div className="relative aspect-square overflow-hidden ring-1 ring-amber/20 shadow-[0_30px_80px_rgba(0,0,0,0.7)]">
                 <Photo src={TEA[1]} alt="Пиала" grade="grade-warm" className="h-full w-full" />

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { motion } from "framer-motion";
 import Photo from "@/components/Photo";
@@ -30,7 +30,7 @@ const TAPE_POS = {
 
 export default function Walls() {
   return (
-    <section id="walls" className="relative overflow-hidden bg-coal py-24 sm:py-36">
+    <section id="walls" className="relative overflow-hidden bg-coal py-16 sm:py-36">
       {/* бетонная стена — статичная: параллакс на слое такого размера
           заставлял браузер перерисовывать всю секцию на каждом кадре */}
       <div className="absolute inset-0 z-0 tex-concrete" />
@@ -59,7 +59,7 @@ export default function Walls() {
           sub="Работы висят прямо в зале, по всем стенам — от двери и до дальнего угла. Кто-то приносит холст, кто-то кусок фанеры со стройки. Через месяц стены выглядят иначе. Это и есть экспозиция."
         />
 
-        <div className="mt-14 grid grid-cols-1 gap-x-8 gap-y-16 sm:mt-20 sm:grid-cols-12 sm:gap-y-24">
+        <div className="mt-10 grid grid-cols-1 gap-x-8 gap-y-12 sm:mt-20 sm:grid-cols-12 sm:gap-y-24">
           {ART.map((art, i) => {
             const L = LAYOUT[i % LAYOUT.length];
             return (
@@ -120,7 +120,7 @@ export default function Walls() {
           })}
         </div>
 
-        <div className="mt-20 flex flex-wrap items-center gap-4">
+        <div className="mt-12 flex flex-wrap items-center gap-4 sm:mt-20">
           <Sticker tone="acid" rotate={-3}>
             ЭКСПОЗИЦИЯ МЕНЯЕТСЯ КАЖДЫЙ МЕСЯЦ
           </Sticker>
@@ -130,7 +130,7 @@ export default function Walls() {
         </div>
       </div>
 
-      <div className="relative z-10 mt-20 border-y border-white/10 py-3">
+      <div className="relative z-10 mt-12 border-y border-white/10 py-3 sm:mt-20">
         <Marquee
           items={["ЭТО НЕ МУЗЕЙ", "ТРОГАТЬ МОЖНО ГЛАЗАМИ", "АВТОР ОБЫЧНО ГДЕ-ТО ЗДЕСЬ"]}
           reverse

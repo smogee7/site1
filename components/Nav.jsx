@@ -77,13 +77,13 @@ export default function Nav({ onLogoClick }) {
           <div className="flex items-center gap-3">
             <button
               onClick={() => go("contacts")}
-              className="hidden border border-bone/35 px-4 py-2 font-cond text-[10px] tracking-[0.26em] text-bone/85 transition-colors hover:border-acid hover:text-acid sm:block"
+              className="hidden min-h-[44px] items-center border border-bone/35 px-4 font-cond text-[10px] tracking-[0.26em] text-bone/85 transition-colors hover:border-acid hover:text-acid sm:inline-flex"
             >
               НЕВСКИЙ, 1
             </button>
             <button
               onClick={() => setMenu(true)}
-              className="flex items-center gap-2 border border-bone/35 px-3 py-2 font-cond text-[10px] tracking-[0.26em] text-bone/85 transition-colors hover:border-acid hover:text-acid lg:hidden"
+              className="flex min-h-[44px] items-center gap-2 border border-bone/35 px-4 py-3 font-cond text-[10px] tracking-[0.26em] text-bone/85 transition-colors hover:border-acid hover:text-acid lg:hidden"
             >
               МЕНЮ
               <span className="flex flex-col gap-[3px]">
@@ -112,7 +112,7 @@ export default function Nav({ onLogoClick }) {
                 </span>
                 <button
                   onClick={() => setMenu(false)}
-                  className="border border-bone/35 px-3 py-2 font-cond text-[10px] tracking-[0.26em] hover:border-blood hover:text-blood"
+                  className="min-h-[44px] border border-bone/35 px-4 py-3 font-cond text-[10px] tracking-[0.26em] hover:border-blood hover:text-blood"
                 >
                   ЗАКРЫТЬ ✕
                 </button>

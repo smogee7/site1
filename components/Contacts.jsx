@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useState } from "react";
 import { SectionHead, Sticker, TechRule } from "@/components/Bits";
@@ -40,7 +40,7 @@ export default function Contacts() {
   }, [mapOpen]);
 
   return (
-    <section id="contacts" className="relative overflow-hidden bg-ink py-24 sm:py-36">
+    <section id="contacts" className="relative overflow-hidden bg-ink py-16 sm:py-36">
       <div className="absolute inset-0 tex-concrete opacity-40" />
       <div className="absolute inset-0 tex-brick opacity-40" />
 
@@ -78,7 +78,7 @@ export default function Contacts() {
                 <dd className="mt-3">
                   <a
                     href="tel:+78125554421"
-                    className="display inline-block text-[6vw] leading-none transition-colors duration-300 hover:text-acid sm:text-[34px]"
+                    className="display inline-flex min-h-[44px] items-center text-[6vw] leading-none transition-colors duration-300 hover:text-acid sm:text-[34px]"
                   >
                     +7 (812) 555-44-21
                   </a>
@@ -223,7 +223,7 @@ function MapModal({ open, onClose }) {
               </div>
               <button
                 onClick={onClose}
-                className="border border-bone/35 px-3 py-2 font-cond text-[10px] tracking-[0.26em] transition-colors hover:border-blood hover:text-blood"
+                className="min-h-[44px] shrink-0 border border-bone/35 px-4 font-cond text-[10px] tracking-[0.26em] transition-colors hover:border-blood hover:text-blood"
               >
                 ЗАКРЫТЬ ✕
               </button>
@@ -250,7 +250,9 @@ function MapModal({ open, onClose }) {
             </div>
 
             <div className="flex flex-col gap-3 border-t border-white/12 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-6">
-              <span className="font-cond text-[10px] tracking-[0.26em] text-dust">
+              {/* подсказку прячем на узких экранах: на телефоне она съедала
+                  высоту, которая нужнее самой карте */}
+              <span className="hidden font-cond text-[10px] tracking-[0.26em] text-dust sm:block">
                 КАРТУ МОЖНО ТЯНУТЬ И МАСШТАБИРОВАТЬ · МЫ ПОД МЕТКОЙ
               </span>
               <div className="flex flex-wrap gap-2">
@@ -258,13 +260,13 @@ function MapModal({ open, onClose }) {
                   href={EXTERNAL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="border border-bone/35 px-4 py-2 font-cond text-[10px] tracking-[0.24em] transition-colors hover:border-acid hover:text-acid"
+                  className="inline-flex min-h-[44px] flex-1 items-center justify-center border border-bone/35 px-4 font-cond text-[10px] tracking-[0.24em] transition-colors hover:border-acid hover:text-acid sm:flex-none"
                 >
                   ОТКРЫТЬ В ЯНДЕКС.КАРТАХ ↗
                 </a>
                 <a
                   href="tel:+78125554421"
-                  className="border border-acid bg-acid px-4 py-2 font-cond text-[10px] tracking-[0.24em] text-ink transition-colors hover:bg-transparent hover:text-acid"
+                  className="inline-flex min-h-[44px] flex-1 items-center justify-center border border-acid bg-acid px-4 font-cond text-[10px] tracking-[0.24em] text-ink transition-colors hover:bg-transparent hover:text-acid sm:flex-none"
                 >
                   +7 (812) 555-44-21
                 </a>

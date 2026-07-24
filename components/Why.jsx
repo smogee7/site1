@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
@@ -116,7 +116,7 @@ export default function Why() {
   };
 
   return (
-    <section id="why" className="relative overflow-hidden bg-coal py-24 sm:py-36">
+    <section id="why" className="relative overflow-hidden bg-coal py-16 sm:py-36">
       <div className="absolute inset-0 tex-concrete opacity-60" />
       <div className="absolute inset-0 tex-scratch opacity-[0.05]" />
 
@@ -178,7 +178,9 @@ export default function Why() {
             ))}
           </div>
         ) : (
-          /* МОБИЛЬНЫЕ: обычная сетка 2×2 */
+          /* МОБИЛЬНЫЕ: сетка 2×2.
+             Не aspect-ratio, а минимальная высота — при фиксированной
+             пропорции описание не помещалось и обрезалось. */
           <div className="mt-12 grid grid-cols-2 gap-3">
             {CARDS.map((c) => (
               <motion.article
@@ -187,7 +189,7 @@ export default function Why() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.6 }}
-                className="aspect-[3/4]"
+                className="min-h-[250px] xs:min-h-[270px]"
               >
                 <Card c={c} folded compact />
               </motion.article>
@@ -207,7 +209,11 @@ export default function Why() {
 
 function Card({ c, folded, compact }) {
   return (
-    <div className="group relative flex h-full w-full flex-col justify-between overflow-hidden border border-white/12 bg-[#101114] p-5 transition-colors duration-500 hover:border-white/30 sm:p-6">
+    <div
+      className={`group relative flex h-full w-full flex-col justify-between overflow-hidden border border-white/12 bg-[#101114] transition-colors duration-500 hover:border-white/30 ${
+        compact ? "gap-4 p-4" : "p-5 sm:p-6"
+      }`}
+    >
       {/* кадр под карточкой */}
       <Photo
         src={c.img}
@@ -239,9 +245,9 @@ function Card({ c, folded, compact }) {
           {c.title}
         </h3>
         <p
-          className={`mt-3 text-[12.5px] leading-relaxed text-dust transition-all duration-500 ${
-            folded && !compact ? "max-h-0 opacity-0" : "max-h-40 opacity-100"
-          }`}
+          className={`mt-3 text-dust transition-all duration-500 ${
+            compact ? "text-[11.5px] leading-[1.5]" : "text-[12.5px] leading-relaxed"
+          } ${folded && !compact ? "max-h-0 opacity-0" : "max-h-40 opacity-100"}`}
         >
           {c.text}
         </p>
