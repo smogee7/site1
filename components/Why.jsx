@@ -238,9 +238,14 @@ function Card({ c, folded, compact }) {
       <div className="relative">
         <h3
           className={`display leading-[0.9] ${
-            compact ? "text-[20px]" : folded ? "text-[26px]" : "text-[34px]"
+            !compact && (folded ? "text-[26px]" : "text-[34px]")
           } transition-all duration-500`}
-          style={{ color: folded ? c.accent : "#efece4" }}
+          style={{
+            color: folded ? c.accent : "#efece4",
+            // на мобильных размер тянется за шириной карточки, чтобы
+            // длинные слова («STREETWEAR») не вылезали за край
+            ...(compact ? { fontSize: "clamp(11px, 3.4vw, 18px)" } : null),
+          }}
         >
           {c.title}
         </h3>
