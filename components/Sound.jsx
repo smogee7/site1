@@ -57,13 +57,12 @@ export default function Sound() {
             </p>
 
             <p className="mt-5 max-w-xl text-[14px] leading-[1.8] text-dust">
-              Студия — единственная закрытая комната в зале: за дверью тихо, снаружи идёт своя
-              жизнь. Красная лампа над косяком значит, что там пишут.
+              Студия — единственная закрытая комната в зале. Здесь записывают треки, работают над новым материалом и готовятся к концертам.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Sticker tone="acid" rotate={-3}>
-                ОТКРЫТЫЙ МИКРОФОН · ЧТ
+                ОТКРЫТЫЙ МИКРОФОН · ПТ
               </Sticker>
               <Sticker tone="ink" rotate={2}>
                 ЗАПИСЬ ПО ДОГОВОРЁННОСТИ
@@ -135,7 +134,7 @@ export default function Sound() {
                     ОДИН МИКРОФОН
                   </div>
                   <p className="mt-2 text-[12px] leading-relaxed text-dust">
-                    Очередь живая. Пришёл — записался — уступил следующему.
+                    Очередь живая. Пришёл — записался.
                   </p>
                 </div>
               </div>

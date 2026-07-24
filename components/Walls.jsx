@@ -56,7 +56,7 @@ export default function Walls() {
               <span className="outline-txt">ГОВОРЯТ</span>
             </>
           }
-          sub="Работы висят прямо в зале, по всем стенам — от двери и до дальнего угла. Кто-то приносит холст, кто-то кусок фанеры со стройки. Через месяц стены выглядят иначе. Это и есть экспозиция."
+          sub="На стенах — работы петербургского художника. Все картины можно посмотреть вживую и приобрести. Экспозиция постепенно меняется, поэтому каждый следующий визит может открыть что-то новое."
         />
 
         <div className="mt-10 grid grid-cols-1 gap-x-8 gap-y-12 sm:mt-20 sm:grid-cols-12 sm:gap-y-24">
@@ -122,7 +122,7 @@ export default function Walls() {
 
         <div className="mt-12 flex flex-wrap items-center gap-4 sm:mt-20">
           <Sticker tone="acid" rotate={-3}>
-            ЭКСПОЗИЦИЯ МЕНЯЕТСЯ КАЖДЫЙ МЕСЯЦ
+            РАБОТЫ ПОСТЕПЕННО ОБНОВЛЯЮТСЯ
           </Sticker>
           <Sticker tone="ink" rotate={2}>
             ХОЧЕШЬ ПОВЕСИТЬ СВОЁ — ПРИНОСИ
@@ -132,7 +132,7 @@ export default function Walls() {
 
       <div className="relative z-10 mt-12 border-y border-white/10 py-3 sm:mt-20">
         <Marquee
-          items={["ЭТО НЕ МУЗЕЙ", "ТРОГАТЬ МОЖНО ГЛАЗАМИ", "АВТОР ОБЫЧНО ГДЕ-ТО ЗДЕСЬ"]}
+          items={["ЭТО НЕ МУЗЕЙ", "ТРОГАТЬ МОЖНО ГЛАЗАМИ", "АВТОР ОБЫЧНО ГДЕ-ТО ЗДЕСЬ", "ПОСМОТРИ ПОБЛИЖЕ", "ВСЕ КАРТИНЫ ПРОДАЮТСЯ"]}
           reverse
           className="font-cond text-[11px] tracking-[0.3em] text-bone/60"
         />

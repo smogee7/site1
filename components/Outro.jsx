@@ -17,10 +17,9 @@ export default function Outro({ onEnter }) {
         transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
         className="max-w-4xl text-[24px] font-light leading-[1.5] text-white sm:text-[40px] lg:text-[52px]"
       >
-        Не всё показывают в интернете.
+        Всё остальное увидишь сам.
         <br className="hidden sm:block" />{" "}
         <span className="text-white/55">
-          Некоторые вещи нужно увидеть своими глазами.
         </span>
       </motion.p>
 

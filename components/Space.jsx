@@ -23,7 +23,7 @@ const STOPS = [
     src: LOFT[1],
     n: "02",
     title: "ЛЕВОЕ КРЫЛО",
-    text: "Столы в краске, банки, трафареты, работы прямо на стенах. Всё, что стоит на полу, кому-то нужно — не выбрасывай.",
+    text: "Столы в краске, банки, трафареты, работы прямо на стенах.",
   },
   {
     src: LOFT[2],
@@ -261,7 +261,7 @@ export default function Space() {
               <span className="text-blood">ВЖИВУЮ</span>
             </p>
             <p className="mt-5 max-w-xs text-[14px] leading-relaxed text-dust">
-              Камера не передаёт запах краски и то, как звучит зал, когда включают колонки.
+              Лучше один раз увидеть.
             </p>
           </div>
         </div>
@@ -269,7 +269,7 @@ export default function Space() {
 
       <div className="relative z-10 mx-auto mt-6 max-w-[1400px] px-5 sm:px-8">
         <span className="font-cond text-[10px] tracking-[0.28em] text-dust">
-          ЛИСТАЙ СТРЕЛКАМИ ИЛИ ТЯНИ МЫШКОЙ
+          ЛИСТАЙ СТРЕЛКАМИ
         </span>
       </div>
     </section>

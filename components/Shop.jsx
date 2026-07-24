@@ -48,15 +48,15 @@ export default function Shop() {
           />
           <div className="flex shrink-0 flex-col items-start gap-3 lg:items-end">
             <Sticker tone="acid" rotate={-3}>
-              ЕДИНСТВЕННАЯ ТОЧКА В СПБ
+              ТЕПЕРЬ И В ПЕТЕРБУРГЕ
             </Sticker>
             <span className="font-cond text-[11px] tracking-[0.28em] text-dust">
-              ПЕРВЫЙ ОФЛАЙН-МАГАЗИН БРЕНДА
+              ОДЕЖДА И АКСЕССУАРЫ БРЕНДА
             </span>
           </div>
         </div>
 
-        <TechRule label="ВЕЩИ ИЗ ОСНОВНОЙ ЛИНЕЙКИ — НЕ ЛИМИТКА, ПРОСТО ВЖИВУЮ" />
+        <TechRule label="ВЕЩИ ИЗ ОСНОВНОЙ ЛИНЕЙКИ" />
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-12 sm:gap-6">
           {CLOTHES.map((item, i) => (
@@ -90,7 +90,7 @@ export default function Shop() {
             "BLATOSPHERA",
             "БРЕНД СЛОВЕТСКОГО",
             "ЕДИНСТВЕННАЯ ТОЧКА В СПБ",
-            "ПЕРВЫЙ ОФЛАЙН-МАГАЗИН",
+            "ВСЁ В НАЛИЧИИ",
           ]}
           className="display text-[26px] tracking-tight text-bone/85 sm:text-[40px]"
           sep="/"

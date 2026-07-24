@@ -102,10 +102,10 @@ export default function Hero({ onEnter }) {
           transition={{ delay: 0.72, duration: 0.8 }}
           className="mt-7 max-w-[22ch] font-cond text-[13px] leading-[1.9] tracking-[0.24em] text-bone/80 sm:max-w-none sm:text-[15px]"
         >
-          Здесь рождаются строки.
+          Галерея. Музыка. Чай. Одежда.
           <br className="sm:hidden" />
           <span className="hidden sm:inline"> </span>
-          Здесь остаются свои.
+          Всё под одной крышей.
         </motion.p>
 
         <motion.div
@@ -126,20 +126,20 @@ export default function Hero({ onEnter }) {
           </span>
           <ScrollHint />
           <span className="hidden font-cond text-[10px] tracking-[0.3em] text-dust sm:block">
-            ЗВОНИТЬ НЕ НАДО — ПРОСТО ЗАЙДИ
+            ВХОД СВОБОДНЫЙ
           </span>
         </div>
         <div className="edge-t border-white/10 bg-ink/70 py-2.5 font-cond text-[11px] tracking-[0.28em] text-bone/70 backdrop-blur-sm">
           <Marquee
             items={[
-              "ГРАФФИТИ",
+              "КАРТИНЫ",
               "СТРИТ-АРТ",
               "BLATOSPHERA",
               "ХИП-ХОП",
               "ЧАЙ",
-              "ПЛЁНКА",
+              "ВЫСТАВКИ",
               "ВИНИЛ",
-              "СВОИ ЗНАЮТ",
+              "СТУДИЯ",
             ]}
             speed={34}
           />
