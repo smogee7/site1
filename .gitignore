@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+build/
+.DS_Store
+*.log
+.env*.local
+.vercel
+
+# локальные настройки инструментов, не нужны в репозитории
+.claude/settings.local.json

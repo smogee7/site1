@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Program Files\\\\nodejs\",\"$env:APPDATA\\\\npm\",\"$env:LOCALAPPDATA\\\\Programs\" -ErrorAction SilentlyContinue | Select-Object -First 30 FullName)",
+      "PowerShell($p = @\\(\"$env:LOCALAPPDATA\\\\Programs\\\\cursor\",\"$env:LOCALAPPDATA\\\\Programs\\\\antigravity\",\"$env:ProgramFiles\\\\nodejs\",\"$env:LOCALAPPDATA\\\\nvm\",\"$env:LOCALAPPDATA\\\\fnm_multishells\"\\); foreach\\($x in $p\\){ if\\(Test-Path $x\\){ Get-ChildItem -Path $x -Filter node.exe -Recurse -ErrorAction SilentlyContinue -Depth 3 | Select-Object -First 3 FullName } }; Get-Command node.exe -ErrorAction SilentlyContinue)",
+      "PowerShell(\"㤠�� Cursor.jsx\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\Users\\\\0_0\\\\Documents\\\\cursor\\\\shield\\\\public\\\\audio\")",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); node -v; npm -v)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); Set-Location \"C:\\\\Users\\\\0_0\\\\Documents\\\\cursor\\\\shield\"; npx --no-install next build)",
+      "PowerShell(\\(Get-Command npm.cmd\\).Source; \\(Get-Command node.exe\\).Source)",
+      "PowerShell($p = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); \\($p -split ';'\\) | Where-Object { $_ -match 'node|npm|nvm|fnm' })",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); Set-Location \"C:\\\\Users\\\\0_0\\\\Documents\\\\cursor\\\\shield\"; npx --no-install next build 2>&1 | Select-Object -Last 20)"
+    ]
+  }
+}
